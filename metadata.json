@@ -1,0 +1,6 @@
+{
+  "name": "حارس الأطلال — لعبة 3D Pixel Art",
+  "description": "لعبة مغامرات ثلاثية الأبعاد بأسلوب Pixel Art المتساوي القياس مع إضاءة كرتونية وحدود بكسل حادة ومياه متحركة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
